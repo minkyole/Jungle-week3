@@ -35,13 +35,13 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A["FName(&quot;Cube&quot;)"] --> B[NamePool 해시 조회]
+    A["FName(&quot;Cube&quot;)"] --> B[NamePool 해시<br/>조회]
     B --> C{이미 있음?}
-    C -- 예 --> D[기존 인덱스 재사용]
-    C -- 아니오 --> E[엔트리 추가 후 인덱스 발급]
-    D --> F[FName = 인덱스 + 번호]
+    C -- 예 --> D[기존 인덱스<br/>재사용]
+    C -- 아니오 --> E[엔트리 추가 후<br/>인덱스 발급]
+    D --> F[FName = 인덱스<br/>+ 번호]
     E --> F
-    F --> G[정수 비교로 빠른 이름 비교]
+    F --> G[정수 비교로<br/>빠른 이름 비교]
 ```
 
 ## 🚀 빌드 및 실행
