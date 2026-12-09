@@ -34,7 +34,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A["FName(&quot;Cube&quot;)"] --> B[NamePool 해시 조회]
     B --> C{이미 있음?}
     C -- 예 --> D[기존 인덱스 재사용]
