@@ -33,6 +33,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A["FName(&quot;Cube&quot;)"] --> B[NamePool 해시 조회]
     B --> C{이미 있음?}
