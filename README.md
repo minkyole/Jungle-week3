@@ -21,12 +21,12 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🏷️ | **FName** | NamePool 기반 문자열 인터닝, None 인덱스 처리 |
-| 📐 | **Grid** | 5칸마다 선 알파를 다르게, 월드축 겹침 해결 |
-| ⚙️ | **설정** | `editor.ini` 파서, ShowFlag 저장 · 복원 |
-| 🔖 | **기타** | UUID 빌보드(AABB 기반 높이), 동적 버퍼 realloc, Color Palette |
+| 🏷️ | **FName** | NamePool 기⁠반 문⁠자⁠열 인⁠터⁠닝, None 인⁠덱⁠스 처⁠리 |
+| 📐 | **Grid** | 5칸⁠마⁠다 선 알⁠파⁠를 다⁠르⁠게, 월⁠드⁠축 겹⁠침 해⁠결 |
+| ⚙️ | **설⁠정** | `editor.ini` 파⁠서, ShowFlag 저⁠장 · 복⁠원 |
+| 🔖 | **기⁠타** | UUID 빌⁠보⁠드(AABB 기⁠반 높⁠이), 동⁠적 버⁠퍼 realloc, Color Palette |
 
 > 📂 **주요 파일:** `FName.cpp`, `NamePool.cpp`, `IniParser.cpp`, `IniConfig.*`, `GraphicsManager.*`
 
@@ -50,9 +50,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| minkyole, HyeokJo, sadoe3, dlrudgh07 | 24개 (merge 제외) |
+| minkyole, HyeokJo, sadoe3, dlrudgh07 | 24개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week3/releases/tag/v1.0)
 
